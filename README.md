@@ -1,0 +1,2 @@
+# password-strength-checker
+# Password Strength Checker (C++)  > Project Overview This project evaluates password strength based on multiple criteria like length, uppercase letters, and digits.  > Features - Checks password length - Detects uppercase letters and digits - Classifies password as Weak, Medium, or Strong  > Tech Used - C++  > Learning Outcome - String handling - Conditional logic - Real-world problem solving  > Future Improvements - Add special character validation - Improve security rules
